@@ -1,19 +1,29 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shannon Video Studio</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101124"><title>5ug5worth 5tudio5</title>
 <style>
-:root{color-scheme:dark;font-family:system-ui,Arial,sans-serif}*{box-sizing:border-box}body{margin:0;background:#0b1020;color:#f7f5ff}header,main,footer{max-width:1050px;margin:0 auto;padding:20px}header{padding-top:36px}h1{font-size:clamp(1.7rem,5vw,2.8rem);margin:0 0 10px;color:#c4b5fd}p{color:#ccd1e6;line-height:1.6}.card{background:#1b2137;border:1px solid #4f5476;border-radius:20px;padding:18px;margin-bottom:18px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-block;padding:12px 18px;background:#8b5cf6;color:white;border-radius:10px;font-weight:700;text-decoration:none}.secondary{background:#343d58}.embed{width:100%;height:800px;min-height:550px;border:0;border-radius:12px;background:#fff}@media(max-width:600px){header,main,footer{padding:14px}.card{padding:12px}.embed{height:850px}}a{color:#d5c6ff}
-</style>
-</head>
-<body>
-<header><h1>🎬 Shannon Video Studio</h1><p>Your personal video creation workspace, with community-hosted free AI demos.</p></header>
-<main>
-<section class="card"><h2>🖼️ Image to video</h2><p>Upload an image, describe movement, and create a short video using the free community Wan 2.2 demo below. Download the result using the player's download control. Free usage is limited and the service may be unavailable.</p>
-<div class="actions"><a class="btn" target="_blank" rel="noopener noreferrer" href="https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster">Open video generator in new tab</a><a class="btn secondary" target="_blank" rel="noopener noreferrer" href="https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti">Text to video</a></div>
-<p>If the embedded generator is blank or doesn't accept an upload, click “Open video generator in new tab” and log in to Hugging Face there.</p>
-<iframe class="embed" title="Wan 2.2 image-to-video generator" loading="lazy" allow="clipboard-read; clipboard-write" src="https://zerogpu-aoti-wan2-2-fp8da-aoti-faster.hf.space/"></iframe></section>
-<section class="card"><h2>ℹ️ About this version</h2><p>This is an embedded third-party generator, not a private server or unlimited free AI engine. Images and prompts go to the community-hosted service. Results, quotas, policies and availability are controlled by the service operator. Don't upload anything sensitive.</p></section>
-</main><footer><small>Shannon Video Studio • Free prototype</small></footer>
-</body></html>
+:root{color-scheme:dark;font-family:system-ui,Arial,sans-serif}*{box-sizing:border-box}body{margin:0;background:#0d1020;color:#f7f5ff}main{max-width:720px;margin:auto;padding:23px 16px 50px}h1{font-size:clamp(2rem,8vw,3rem);margin:8px 0;color:#be9cff;letter-spacing:-1px}h2{margin:0 0 10px}.lead{color:#ccd1e3}.card{background:#1c2136;border:1px solid #444b72;border-radius:20px;padding:20px;margin-top:20px;box-shadow:0 10px 30px #0002}label{display:block;font-weight:650;margin:14px 0 5px}input,textarea,select,button,.linkbutton{width:100%;padding:13px 14px;background:#10162c;color:white;border:1px solid #697092;border-radius:11px;font:inherit}textarea{min-height:120px;resize:vertical}button,.linkbutton{background:#8d65fd;border:0;font-weight:750;cursor:pointer;text-align:center;text-decoration:none;display:block;margin-top:15px}button:disabled{opacity:.6;cursor:wait}.secondary{background:#303a64}.hint,small{color:#cbd0e3;line-height:1.5}.status{padding:12px;border-radius:10px;background:#11172d;color:#e7d9ff;min-height:44px}video{width:100%;border-radius:12px;margin-top:12px}a{color:#d5c4ff}.linkbutton{color:white}details{margin-top:14px}summary{cursor:pointer;font-weight:bold}input:focus-visible,textarea:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #e4baff;outline-offset:2px}
+
+/* Portrait-first 9:16 mobile layout. All features remain in a single vertical column. */
+html,body{width:100%;max-width:100%;overflow-x:hidden}main{width:100%;max-width:430px;padding:12px 12px 28px}h1{font-size:clamp(1.65rem,7.5vw,2.15rem);line-height:1.1;overflow-wrap:anywhere;margin:4px 0}h2{font-size:1.05rem;margin-bottom:5px}.lead{font-size:.86rem;margin:5px 0 10px;line-height:1.35}.card{padding:12px;border-radius:15px;margin-top:10px;box-shadow:none}label{font-size:.87rem;margin:9px 0 4px}textarea{min-height:72px;height:76px;font-size:16px}#finalprompt{height:84px}input,textarea,select,button,.linkbutton{max-width:100%;min-width:0;padding:10px 11px;border-radius:9px}button,.linkbutton{margin-top:9px;font-size:.91rem}.hint,small{font-size:.79rem;line-height:1.3}.status{padding:8px;margin:9px 0;font-size:.81rem;min-height:0}.card p{margin:6px 0}section:last-child{margin-top:10px}
+@media(max-width:360px){main{padding:9px}h1{font-size:1.55rem}.card{padding:10px}button,.linkbutton{padding:9px}}
+@media (orientation:landscape) and (max-height:520px){main{max-width:430px;margin:auto}}
+</style></head><body><main>
+<h1>🎬 5ug5worth 5tudio5</h1><p class="lead">Bring your own photos to life. Keep the original person's appearance and direct natural movement.</p>
+<section class="card"><h2>📸 Animate a real photo</h2>
+<p class="hint">Keep your photo ready. You will upload it directly to the free generator.</p>
+<label for="action">What should happen?</label><textarea id="action" placeholder="For example: The person slowly turns toward the camera and smiles. Their face, hairstyle, clothes and background stay unchanged."></textarea>
+
+<button id="makeprompt" type="button">Create a stronger motion prompt</button>
+<label for="finalprompt">Prompt to paste into the video generator</label><textarea id="finalprompt" aria-label="Finished prompt"></textarea>
+<button id="copy" class="secondary" type="button">Copy prompt</button><p class="status" id="status" role="status" aria-live="polite">Create a prompt, then open the free generator below.</p>
+<a class="linkbutton" href="https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster" target="_blank" rel="noopener noreferrer">Open free image-to-video generator ↗</a>
+<p class="hint"><small>Upload the same photo and paste your prompt in the Hugging Face generator. The generator controls availability, length, and download. This page does not itself run AI generation.</small></p>
+</section><section class="card"><h2>🎯 Better results with real photos</h2><p class="hint">Ask for one simple movement at a time. Use a clear photo with the face visible. Tell the model to keep identity, hairstyle, clothes, and background stable. Generated faces may still drift and prompts may not be followed exactly.</p><p class="hint">Only animate photos you have permission to use, and don't present synthetic video as genuine footage.</p></section>
+</main><script>
+const $=id=>document.getElementById(id);
+$('makeprompt').addEventListener('click',()=>{const action=$('action').value.trim();if(!action){$('status').textContent='Describe the movement you want first.';return;}const text=`Animate the person in the reference photograph. Action: ${action}\nPreserve the same person's facial identity, facial proportions, hairstyle, clothing, age appearance and original background throughout. Keep the motion subtle, fluid and physically natural. Use a steady camera. No new objects, no added people, no sudden cuts, no face morphing or hairstyle changes. Prioritize identity consistency over dramatic motion.`;$('finalprompt').value=text;$('status').textContent='Prompt ready. Copy it and use it with your photo in the free generator.';});
+$('copy').addEventListener('click',async()=>{const value=$('finalprompt').value.trim();if(!value){$('status').textContent='Create a motion prompt first.';return;}try{await navigator.clipboard.writeText(value);$('status').textContent='Copied! Paste it into the free generator.';}catch(e){$('finalprompt').focus();$('finalprompt').select();$('status').textContent='Text selected. Press Ctrl+C (PC) or Copy (phone).';}});
+</script></body></html>
